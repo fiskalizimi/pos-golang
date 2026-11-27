@@ -218,7 +218,7 @@ The POS Coupon includes:
 * **Type** this is the type of the coupon. It is an enum value and can be:
     * ```SALE``` (numeric value of 1) - represents a sale
     * ```CANCEL``` (numeric value of 2) - represents a cancelled coupon. When the coupon type is ```CANCEL``` the **ReferenceNo** must be the **CouponId** of the original sale
-    * ```RETURN``` (numeric value of 3) - represents returned items. When the coupon type is ```SALE``` the **ReferenceNo** must be the **CouponId** of the original sale
+    * ```RETURN``` (numeric value of 3) - represents returned items. When the coupon type is ```RETURN``` the **ReferenceNo** must be the **CouponId** of the original sale
 * **Time** the time fiscal coupon is issued. The value is Unix timestamp
 * **Items** is an array of `CouponItem` objects. Each `CouponItem` represents an item sold to the customer, and has the following information:
     * **Name** - is the name of the article
